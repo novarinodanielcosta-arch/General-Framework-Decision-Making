@@ -1,0 +1,62 @@
+cff-version: 1.2.0
+message: "If you use this software or its data, please cite it using the metadata below."
+type: software
+title: "GFM — Reference code and data for 'Responsible Decision-Making under Incompleteness: A Gödel–Fuzzy–Markov Theory of Action in Epistemically Limited Systems'"
+abstract: >-
+  Reference implementation, controlled experiments, and reproducibility package for
+  the Gödel–Fuzzy–Markov (GFM) theory of responsible decision-making under
+  incompleteness. The code implements the responsibility functional R and the
+  mechanism-isolation experiments (reversibility vs. CVaR; fuzzy vs. probabilistic
+  features), the MiniGrid distribution-shift and LavaGap benchmarks evaluated with
+  rliable statistics (IQM, bootstrap 95% confidence intervals, permutation tests, and
+  effect sizes), the learned-reversibility experiment, and the script that regenerates
+  the empirical section from the stored results. All experiments use fixed seeds and
+  are deterministic.
+version: "1.0.0"
+date-released: "2026-06-30"
+license: MIT
+
+# --- Authors -------------------------------------------------------------------
+# REPLACE the placeholder below with the real author(s). Add one block per author.
+# The 'orcid' line is optional; uncomment and fill it if available.
+authors:
+  - family-names: "[FAMILY NAME — TO BE COMPLETED]"
+    given-names: "[GIVEN NAME — TO BE COMPLETED]"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"
+    # affiliation: "[AFFILIATION — TO BE COMPLETED]"
+
+# --- Where the code lives ------------------------------------------------------
+# REPLACE USER/REPO with your actual GitHub path once the repository is created.
+repository-code: "https://github.com/USER/REPO"
+url: "https://github.com/USER/REPO"
+
+keywords:
+  - "decision-making under incompleteness"
+  - "fuzzy logic"
+  - "Markov decision processes"
+  - "decisional responsibility"
+  - "artificial intelligence safety"
+  - "reinforcement learning"
+  - "reproducibility"
+
+# --- Archival DOI (Zenodo) -----------------------------------------------------
+# Zenodo mints a DOI when you create a GitHub release linked to Zenodo. AFTER that,
+# uncomment the block below and paste the DOI it assigns (digits only, e.g.
+# 10.5281/zenodo.1234567).
+# identifiers:
+#   - type: doi
+#     value: "10.5281/zenodo.XXXXXXX"
+#     description: "Archived snapshot of this release on Zenodo"
+
+# --- Preferred citation (the article) ------------------------------------------
+# Makes "Cite this repository" point to the paper. Fill in journal/year/volume/
+# pages/doi once the article is accepted; uncomment the 'doi' line when available.
+preferred-citation:
+  type: article
+  title: "Responsible Decision-Making under Incompleteness: A Gödel–Fuzzy–Markov Theory of Action in Epistemically Limited Systems"
+  authors:
+    - family-names: "[FAMILY NAME — TO BE COMPLETED]"
+      given-names: "[GIVEN NAME — TO BE COMPLETED]"
+  year: 2026
+  journal: "[JOURNAL — TO BE COMPLETED]"
+  # doi: "10.XXXX/XXXXXX"

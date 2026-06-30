@@ -1,0 +1,22 @@
+# Requirements for the GFM (Gödel–Fuzzy–Markov) reference code and experiments.
+#
+# Reference environment: Python 3.12.3
+# Install with:  pip install -r requirements.txt
+#
+# These are the DIRECT dependencies actually imported by the scripts, pinned to the
+# exact versions used to produce the results reported in the paper. Pinning the exact
+# versions is what makes the reported point estimates, confidence intervals, p-values
+# and effect sizes bit-for-bit reproducible.
+
+numpy==2.4.4          # core numerics (used by every script)
+gymnasium==1.3.0      # environment API; gym.make(...) for the MiniGrid tasks (gfm_validation.py)
+minigrid==3.1.0       # registers the MiniGrid environments (DistShift, LavaGap)
+rliable==1.2.0        # stratified-bootstrap IQM and 95% CIs (gfm_validation.py: iqm_ci)
+
+# Transitive dependency, installed automatically by rliable; recorded here for the
+# record because rliable's interval estimates are what the paper reports:
+#   scipy==1.17.1
+#
+# Note: gfm_validation.py contains a pure-NumPy fallback for the bootstrap CI if rliable
+# is unavailable, so the code still runs without rliable — but the published confidence
+# intervals were computed WITH rliable, so it is listed as a real dependency.
